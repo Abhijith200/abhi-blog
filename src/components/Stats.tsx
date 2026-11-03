@@ -36,7 +36,7 @@ function AnimatedCounter({ value, suffix, isVisible }: { value: number; suffix: 
 
 const stats = [
     {
-        value: 1,
+        value: 2,
         suffix: "+",
         label: "Years of Experience",
     },
