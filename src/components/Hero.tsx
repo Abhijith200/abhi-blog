@@ -16,7 +16,7 @@ export function Hero() {
             {/* Giant Background Text */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-0 pointer-events-none select-none">
                 <h1 className="text-[20vw] md:text-[30vw] font-bold text-white/[0.02] tracking-widest leading-none font-outline-2">
-                    HI
+                    Hi, I`m Abhijith V.
                 </h1>
             </div>
 
@@ -27,13 +27,13 @@ export function Hero() {
                     transition={{ duration: 0.5 }}
                     className="order-2 lg:order-1"
                 >
-                    <h2 className="text-2xl md:text-3xl font-medium mb-4 text-white">I am Abhijith V</h2>
+                    {/* <h2 className="text-2xl md:text-3xl font-medium mb-4 text-white">I am Abhijith V</h2> */}
                     <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none mb-6">
-                        <span className="text-purple-500">Frontend</span><br />
-                        Developer.
+                        <span className="text-purple-500">Building Modern</span><br />
+                        Web Experiences.
                     </h1>
                     <p className="text-white/60 text-lg max-w-lg mb-8 leading-relaxed">
-                        Frontend Developer with 2+ years of experience, skilled in HTML, CSS, JavaScript, and React.js, passionate about building responsive, user-friendly, and visually appealing web interfaces with a strong focus on continuous learning and quality delivery.
+                        I`m a Frontend Developer with 2+ years of experience building responsive, user-friendly web applications using React.js and modern frontend technologies. I enjoy creating resuable components, integrating APIs and turning ideas into functional digital experiences.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center gap-8 mb-12">

@@ -17,8 +17,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio | React Developer",
-  description: "Web developer portfolio showcasing projects and skills.",
+  title: "Abhijith V. | Frontend React Developer in Kerala",
+  description: "I'm Abhijith V., a Frontend Developer specializing in React.js, Next.js, Javascript and Typescript. Explore my web development projects, technical skills and professional experience.",
 };
 
 export default function RootLayout({

@@ -92,7 +92,7 @@ export function Experience() {
                     </div>
 
                     {/* Education Column */}
-                    <div>
+                    {/* <div>
                         <div className="flex items-center gap-4 mb-12">
                             <GraduationCap className="text-primary w-8 h-8" />
                             <h2 className="text-3xl font-bold text-gradient">My Education</h2>
@@ -116,7 +116,7 @@ export function Experience() {
                                 </div>
                             ))}
                         </div>
-                    </div>
+                    </div> */}
                 </div>
             </div>
         </section>

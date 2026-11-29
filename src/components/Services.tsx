@@ -8,27 +8,27 @@ const services = [
     {
         id: "01",
         title: "Frontend Development",
-        description: "I build fast, responsive, and scalable web applications using modern technologies like React.js, JavaScript, and Tailwind CSS. My focus is on delivering clean code and seamless user experiences across all devices.",
+        description: "I build responsive web interfaces using React.js, Javascript, HTML, CSS and modern frontend tools, with a focus on usability, maintainability and performance.",
     },
     {
         id: "02",
-        title: "UI/UX Implementation",
-        description: "I transform designs into pixel-perfect, interactive user interfaces. Whether it’s from Figma or custom ideas, I ensure visually appealing and user-friendly layouts with smooth interactions.",
+        title: "UI Implementation",
+        description: "I turn design concepts and layouts into clean, responsive interfaces that work smoothly across desktop, tablet and mobile screens.",
     },
     {
         id: "03",
-        title: "Component-Based Development",
-        description: "I develop reusable and modular UI components, making your application scalable, maintainable, and efficient for future growth.",
+        title: "Reusable React Components",
+        description: "I create reusable components and structured UI sections that make frontend projects easier to maintain and extend",
     },
     {
         id: "04",
-        title: "Website Development",
-        description: "I create different types of websites tailored to your needs: Business & Company Websites, Portfolio Websites, Landing Pages, Job Portals & Listing Platforms, Service-based Websites.",
+        title: "Business Website Development",
+        description: "I create business websites, landing pages, portfolio websites and service-based websites that present information clearly and guide visitors towards an enquiry.",
     },
     {
         id: "05",
-        title: "Deployment & Maintenance",
-        description: "I deploy websites using platforms like Vercel and Firebase, ensuring smooth performance and continuous updates. I also provide ongoing maintenance and support.",
+        title: "Website Updates and Maintenance",
+        description: "I help update website content, layouts, images and responsive behaviour, and support ongoing improvements after launch.",
     },
 ];
 
@@ -43,7 +43,7 @@ export function Services() {
                         My Services
                     </h2>
                     <p className="text-white/60 max-w-2xl">
-                        We put your ideas and thus your wishes in the form of a unique web project that inspires you and your customers.
+                        I build responsive, user-friendly websites and web interfaces that help businesses present their services clearly and connect with their customers.
                     </p>
                 </div>
 
