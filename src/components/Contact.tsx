@@ -5,6 +5,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { useState } from "react";
 
 export function Contact() {
+    const [isSubmitted, setIsSubmitted] = useState(false);
     const [formData, setFormData] = useState({
         firstname: "",
         lastname: "",
@@ -16,18 +17,28 @@ export function Contact() {
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
-        const { firstname, lastname, email, phone, service, message } = formData;
+        const { firstname, lastname, email, phone, service, message: inquiryMessage } = formData;
 
-        const subject = `Portfolio Inquiry from ${firstname} ${lastname}`;
-        const body = `Name: ${firstname} ${lastname}
+        const message = `Hello Abhijith, I have a new portfolio inquiry.
+
+Name: ${firstname} ${lastname}
 Email: ${email}
 Phone: ${phone}
 Service: ${service}
 
 Message:
-${message}`;
+${inquiryMessage}`;
 
-        window.location.href = `mailto:abhijith.v1604@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.open(`https://wa.me/917510928324?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+        setFormData({
+            firstname: "",
+            lastname: "",
+            email: "",
+            phone: "",
+            service: "",
+            message: "",
+        });
+        setIsSubmitted(true);
     };
 
     return (
@@ -39,7 +50,7 @@ ${message}`;
 
                     <div>
                         <h2 className="text-3xl md:text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-white mb-6">
-                            Let's work together!
+                            Let&apos;s work together!
                         </h2>
                         <p className="text-white/60 mb-12 max-w-md">
                             I design and code beautifully simple things, and I love what I do. Just simple like that!
@@ -52,14 +63,20 @@ ${message}`;
                                     placeholder="First name"
                                     className="w-full bg-black/20 border border-white/10 rounded-xl px-6 py-4 text-white placeholder:text-white/30 focus:outline-none focus:border-primary transition-colors"
                                     value={formData.firstname}
-                                    onChange={(e) => setFormData({ ...formData, firstname: e.target.value })}
+                                onChange={(e) => {
+                                    setFormData({ ...formData, firstname: e.target.value });
+                                    setIsSubmitted(false);
+                                }}
                                 />
                                 <input
                                     type="text"
                                     placeholder="Last name"
                                     className="w-full bg-black/20 border border-white/10 rounded-xl px-6 py-4 text-white placeholder:text-white/30 focus:outline-none focus:border-primary transition-colors"
                                     value={formData.lastname}
-                                    onChange={(e) => setFormData({ ...formData, lastname: e.target.value })}
+                                onChange={(e) => {
+                                    setFormData({ ...formData, lastname: e.target.value });
+                                    setIsSubmitted(false);
+                                }}
                                 />
                             </div>
 
@@ -69,28 +86,35 @@ ${message}`;
                                     placeholder="Email address"
                                     className="w-full bg-black/20 border border-white/10 rounded-xl px-6 py-4 text-white placeholder:text-white/30 focus:outline-none focus:border-primary transition-colors"
                                     value={formData.email}
-                                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                                onChange={(e) => {
+                                    setFormData({ ...formData, email: e.target.value });
+                                    setIsSubmitted(false);
+                                }}
                                 />
                                 <input
                                     type="tel"
                                     placeholder="Phone number"
                                     className="w-full bg-black/20 border border-white/10 rounded-xl px-6 py-4 text-white placeholder:text-white/30 focus:outline-none focus:border-primary transition-colors"
                                     value={formData.phone}
-                                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                                onChange={(e) => {
+                                    setFormData({ ...formData, phone: e.target.value });
+                                    setIsSubmitted(false);
+                                }}
                                 />
                             </div>
 
                             <select
                                 className="w-full bg-black/20 border border-white/10 rounded-xl px-6 py-4 text-white/70 focus:outline-none focus:border-primary transition-colors appearance-none"
                                 value={formData.service}
-                                onChange={(e) => setFormData({ ...formData, service: e.target.value })}
+                                onChange={(e) => {
+                                    setFormData({ ...formData, service: e.target.value });
+                                    setIsSubmitted(false);
+                                }}
                             >
                                 <option value="" disabled>Select a service</option>
                                 <option value="web" className="text-black">Web Design</option>
                                 <option value="ux" className="text-black">UI/UX Design</option>
                                 <option value="dev" className="text-black">Web Development</option>
-                                <option value="dev" className="text-black">Digital Marketing</option>
-                                <option value="dev" className="text-black">Social Media Marketing</option>
                             </select>
 
                             <textarea
@@ -98,12 +122,20 @@ ${message}`;
                                 rows={4}
                                 className="w-full bg-black/20 border border-white/10 rounded-xl px-6 py-4 text-white placeholder:text-white/30 focus:outline-none focus:border-primary transition-colors resize-none"
                                 value={formData.message}
-                                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                                onChange={(e) => {
+                                    setFormData({ ...formData, message: e.target.value });
+                                    setIsSubmitted(false);
+                                }}
                             />
 
                             <Button type="submit" size="lg" className="w-full md:w-auto px-12 rounded-full gradient-btn">
                                 Send Message
                             </Button>
+                            {isSubmitted && (
+                                <p role="status" className="text-sm text-green-400">
+                                    Thank you for contacting me! Your message is ready to send on WhatsApp.
+                                </p>
+                            )}
                         </form>
                     </div>
 

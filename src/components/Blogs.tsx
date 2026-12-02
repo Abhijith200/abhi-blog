@@ -5,23 +5,23 @@ import { ArrowUpRight } from "lucide-react";
 const blogs = [
     {
         id: 1,
-        title: "The Future of Web Development",
-        date: "Dec 20, 2023",
-        category: "Development",
+        title: "Building Responsive Websites with React",
+        date: "Dec 2, 2026",
+        category: "Frontend",
         image: "/blogs/blog1.jpg",
     },
     {
         id: 2,
-        title: "10 Tips for Better UI Design",
-        date: "Nov 15, 2023",
-        category: "Design",
+        title: "Creating Reusable React Components and APIs",
+        date: "Nov 20, 2026",
+        category: "React",
         image: "/blogs/blog3.jpg",
     },
     {
         id: 3,
-        title: "Understanding React Server Components",
-        date: "Oct 05, 2023",
-        category: "React",
+        title: "Keeping Business Websites Fresh with Duda",
+        date: "Oct 28, 2026",
+        category: "Duda",
         image: "/blogs/blog2.jpg",
     },
 ];

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDownLeft, Download, Facebook, Github, Instagram, Linkedin, Twitter } from "lucide-react";
+import { Download, Github, Instagram, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
@@ -28,12 +28,15 @@ export function Hero() {
                     className="order-2 lg:order-1"
                 >
                     {/* <h2 className="text-2xl md:text-3xl font-medium mb-4 text-white">I am Abhijith V</h2> */}
-                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none mb-6">
+                    <p className="text-primary font-semibold tracking-wide mb-4">
+                        Hi, I’m Abhijith V.
+                    </p>
+                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[0.95] mb-8">
                         <span className="text-purple-500">Building Modern</span><br />
                         Web Experiences.
                     </h1>
-                    <p className="text-white/60 text-lg max-w-lg mb-8 leading-relaxed">
-                        I`m a Frontend Developer with 2+ years of experience building responsive, user-friendly web applications using React.js and modern frontend technologies. I enjoy creating resuable components, integrating APIs and turning ideas into functional digital experiences.
+                    <p className="text-white/70 text-lg max-w-xl mb-10 leading-relaxed">
+                        I’m a Frontend Developer with 2+ years of experience building responsive, user-friendly web applications with React.js. I create reusable components, integrate APIs, and turn ideas into polished digital experiences.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center gap-8 mb-12">
@@ -53,13 +56,13 @@ export function Hero() {
                             {/* <Link href="#" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
                                 <Twitter size={18} />
                             </Link> */}
-                            <Link href="https://github.com/Abhijith200" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
+                            <Link href="https://github.com/Abhijith200" target="_blank" rel="noopener noreferrer" aria-label="Visit Abhijith's GitHub profile" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
                                 <Github size={18} /> {/* Using Github as placeholder for Dribbble-like icon if need be, or just Github */}
                             </Link>
-                            <Link href="https://www.linkedin.com/in/abhijith-v-1431a0336/" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
+                            <Link href="https://www.linkedin.com/in/abhijith-v-1431a0336/" target="_blank" rel="noopener noreferrer" aria-label="Visit Abhijith's LinkedIn profile" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
                                 <Linkedin size={18} />
                             </Link>
-                            <Link href="https://www.instagram.com/heyy.ab_hi_/" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
+                            <Link href="https://www.instagram.com/heyy.ab_hi_/" target="_blank" rel="noopener noreferrer" aria-label="Visit Abhijith's Instagram profile" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">
                                 <Instagram size={18} />
                             </Link>
                             {/* <Link href="#" className="w-10 h-10 rounded-full border border-purple-500/50 flex items-center justify-center text-purple-400 hover:bg-purple-500 hover:text-white transition-all">

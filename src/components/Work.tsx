@@ -12,7 +12,7 @@ const projects = [
     {
         id: 1,
         title: "Fitness & Health",
-        description: "In pursuit of good health - A modern fitness experience platform.",
+        description: "A responsive fitness website designed to present fitness services and provide visitors with a clear, modern browsing experience. ",
         category: "Web Development",
         image: "/projects/project4.png",
         link: "https://slog-fitness.web.app/",
@@ -20,7 +20,7 @@ const projects = [
     {
         id: 2,
         title: "Job Placement Portal",
-        description: "Job Listing & Career Placement Web Application",
+        description: "A job listing and career platform that helps users explore opportunities and access career-related information.",
         category: "Web Development",
         image: "/projects/project2.png",
         link: "https://betterjob-placement.web.app/",
@@ -28,7 +28,7 @@ const projects = [
     {
         id: 3,
         title: "Business Consulting",
-        description: "GrayFord Consultants - Establish your business with confidence.",
+        description: "A business consulting website that presents the company's services, information and contact pathways in a clear, professional layout.",
         category: "Web Development",
         image: "/projects/grayford.jpg",
         link: "https://www.grayfordconsultants.com/",
@@ -36,7 +36,7 @@ const projects = [
     {
         id: 4,
         title: "Aurum & Stone Jewels",
-        description: "Hand-crafted heirloom jewelry inspired by tradition and modern aesthetics.",
+        description: "A jewellery website showcasing product imagery and brand identity through a polished, responsive presentation.",
         category: "Web Development",
         image: "/projects/project3.jpeg",
         link: "http://aurum-gold-two.vercel.app/",
